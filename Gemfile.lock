@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    gb-station-data (11.1.0)
+    gb-station-data (11.2.0)
 
 GEM
   remote: https://rubygems.org/
